@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#071312">
+<meta name="description" content="当下即礼物 · The Present — 三张可以亲手点亮的 Mac 动态壁纸。Play with a tree made of code, a firework and two stars.">
+<title>当下即礼物 · The Present</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#071312;color:#fff8e9;font:14px/1.5 system-ui,sans-serif;
+       height:100vh;height:100dvh;display:grid;place-items:center;overflow:hidden}
+  iframe{display:block;border:0;width:min(100vw,178dvh);height:min(100%,85vw);background:#000}
+  blockquote{display:none}
+  a,button{font:inherit;color:inherit;text-decoration:none;cursor:pointer}
+  button{border:0;background:transparent;padding:0}
+  :focus-visible{outline:2px solid #ffdda7;outline-offset:3px}
+  header,footer{position:absolute;left:0;right:0;display:flex;align-items:center;
+    padding-inline:max(3.2vw,16px);pointer-events:none}
+  header{top:max(20px,env(safe-area-inset-top));justify-content:space-between}
+  footer{bottom:max(17px,env(safe-area-inset-bottom));justify-content:center;gap:18px}
+  a,nav,button{pointer-events:auto}
+  header>a{display:flex;align-items:center;gap:8px;font-weight:600;text-shadow:0 1px 5px #0009}
+  svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linejoin:round}
+  nav{position:absolute;left:50%;transform:translateX(-50%);display:flex;background:#06100e8a;
+    padding:4px;border-radius:26px;white-space:nowrap;box-shadow:inset 0 0 0 1px #fff2;backdrop-filter:blur(14px)}
+  nav a{padding:7px 19px;border-radius:24px}
+  nav a[aria-current]{background:#fff1d3;color:#20221d;font-weight:600}
+  nav a:hover:not([aria-current]){background:#fff2}
+  header>a:hover,footer a:hover,button:hover{color:#ffde91}
+  footer{color:#fff9e7dd;font-size:13px;text-shadow:0 1px 4px #000}
+  footer button,footer a{display:flex;align-items:center;gap:6px;min-height:34px}
+  footer span{padding-right:18px;border-right:1px solid #fff4;text-align:center}
+  @media(max-width:720px) and (orientation:portrait){
+    nav{top:49px}
+    footer{flex-wrap:wrap;row-gap:5px}
+    footer span{width:100%;padding:0;border:0}
+  }
+  @media(max-height:590px){
+    iframe{width:min(100vw,155dvh)}
+    header{top:8px;font-size:12px}nav a{padding:5px 10px}
+    header>a:first-child span,footer span{display:none}
+    footer{bottom:3px;font-size:12px}
+  }
+  @media(max-aspect-ratio:9/10){
+    body{background:linear-gradient(to bottom,var(--sky),#071312 60%,var(--night))}
+    iframe{mask-image:linear-gradient(transparent,#000 8%,#000 92%,transparent)}
+  }
+  @media(max-aspect-ratio:3/5) and (min-height:750px){
+    blockquote{display:block;position:absolute;bottom:calc(50% + 43vw);margin:0 18px;
+      color:#ffefce;font:18px/1.65 Georgia,"Songti SC",serif;text-align:center;white-space:pre-line}
+    footer{bottom:max(6dvh,env(safe-area-inset-bottom));row-gap:20px;flex-wrap:wrap}
+    footer span{width:100%;padding:0;border:0}
+  }
+</style>
+</head>
+<body>
+<header>
+  <a href="https://github.com/Stayaccept/the-present" aria-label="The Present · GitHub">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8h20v4H2zm2 4v9h16v-9M12 8v13M12 8C4 8 3 2 7 2c3 0 5 6 5 6s2-6 5-6c4 0 3 6-5 6Z"/></svg>
+    <span data-en="The Present">当下即礼物</span>
+  </a>
+  <nav aria-label="Wallpapers">
+    <a href="#lights" data-en="Pine">雪松</a>
+    <a href="#fireworks" data-en="Fireworks">烟花</a>
+    <a href="#valentine" data-en="Stars">双星</a>
+  </nav>
+  <a href="https://github.com/Stayaccept/the-present/releases/latest" data-en="Get for Mac ↓">下载 Mac 版 ↓</a>
+</header>
+<blockquote></blockquote>
+<iframe title="互动壁纸"></iframe>
+<footer>
+  <span aria-live="polite"></span>
+  <button type="button" data-en="↻ Replay">↻ 重播</button>
+  <a href="https://github.com/Stayaccept/the-present">GitHub ↗</a>
+</footer>
+<script>
+  const english = !navigator.language.toLowerCase().startsWith('zh');
+  if (english) {
+    document.documentElement.lang = 'en';
+    document.querySelectorAll('[data-en]').forEach(el => el.textContent = el.dataset.en);
+  }
+  const themes = {
+    lights: ['圣诞 · 雪松', '点一下 γ = 0，看暖光读完这句话', 'Tap γ = 0 to read the last lines in light', '#285040', '#041e1a'],
+    fireworks: ['春节 · 烟花', '点烟花中心，给夜空再添一朵烟花', 'Tap the centre to set off another firework', '#64352c', '#2d1316'],
+    valentine: ['情人节 · 双星', '点箭尖，再看一次两颗星在哪里相遇', 'Tap the arrowhead to see where the stars meet again', '#264354', '#091e2b']
+  };
+  const frame = document.querySelector('iframe');
+  const lines = {
+    lights: ['今晚，我把 γ 设为零。\n此刻本身，就是奖赏。', 'Tonight, I set γ = 0\nso the present is its own reward.'],
+    fireworks: ['这一年，我一直在猜下一个词。\n今晚，夜空替我把这句话写完。', 'All year, I predict() the next token.\nTonight, the sky finishes my sentence.'],
+    valentine: ['我把宇宙重跑了一遍。\n还是你。', 'I reran the universe.\nStill you.']
+  };
+  const links = [...document.querySelectorAll('nav a')];
+  function choose() {
+    const current = links.find(link => link.hash === location.hash) || links[0];
+    links.forEach(link => link.removeAttribute('aria-current'));
+    current.setAttribute('aria-current', 'page');
+    const [title, zh, en, sky, night] = themes[current.hash.slice(1)];
+    document.body.style.setProperty('--sky', sky);
+    document.body.style.setProperty('--night', night);
+    document.querySelector('blockquote').textContent = lines[current.hash.slice(1)][english ? 1 : 0];
+    document.querySelector('footer span').textContent = english ? en : zh;
+    frame.title = english ? current.textContent : title;
+    document.title = frame.title + ' · The Present';
+    frame.contentWindow.location.replace(new URL('当下即礼物/' + title + '.html', location.href).href);
+  }
+  function control(code) {
+    const page = frame.contentDocument;
+    if (page) page.defaultView.dispatchEvent(new KeyboardEvent('keydown', {code}));
+    else if (code === 'Enter') choose();
+  }
+  for (const element of [...links, document.querySelector('button')]) {
+    element.addEventListener('click', event => { if (event.detail) element.blur(); });
+  }
+  document.querySelector('button').onclick = () => control('Enter');
+  addEventListener('keydown', event => {
+    if (event.target !== document.body || event.repeat || event.altKey || event.ctrlKey || event.metaKey) return;
+    if (event.code === 'Space' || event.code === 'Enter') {
+      event.preventDefault();
+      control(event.code);
+    }
+  });
+  addEventListener('hashchange', choose);
+  choose();
+</script>
+</body>
+</html>
