@@ -5,6 +5,8 @@
 > 本项目仅供非商业使用，欢迎体验、学习与交流。内嵌字体仍遵循其原有许可。
 >
 > 圣诞树的创意灵感来自小红书作者 **off-key💥(没流量版)** 的[《和GPT一起把圣诞节装进了（ ）》](https://www.xiaohongshu.com/discovery/item/6b292652000000000f02bad1?source=webshare&xhsshare=pc_web&xsec_token=ABni5z_wxkpg8qeY3OiYUqA37PHGx0fzZB0C-BLFtVKP4=&xsec_source=pc_share)。感谢原作者的启发！原帖可能需要登录小红书查看。
+>
+> 壁纸中的指尖陀螺（EDC）以 **老铁匠** 的作品为原型。
 
 <h1 align="center">当下即礼物 · The Present</h1>
 
