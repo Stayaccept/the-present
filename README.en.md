@@ -6,7 +6,7 @@
 >
 > The Christmas tree was inspired by [《和GPT一起把圣诞节装进了（ ）》](https://www.xiaohongshu.com/discovery/item/6b292652000000000f02bad1?source=webshare&xhsshare=pc_web&xsec_token=ABni5z_wxkpg8qeY3OiYUqA37PHGx0fzZB0C-BLFtVKP4=&xsec_source=pc_share), a Xiaohongshu post by **off-key💥(没流量版)**. Thank you for the inspiration! Xiaohongshu may ask you to sign in to view the post.
 >
-> The fidget spinners (EDC) in these wallpapers are modeled on designs by **老铁匠**.
+> The fidget spinner brand featured in these wallpapers is **[LAUTIE (老铁匠)](https://lautie.com/)**.
 
 <h1 align="center">The Present · 当下即礼物</h1>
 
