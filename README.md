@@ -119,6 +119,8 @@ open "./当下即礼物/当下即礼物.app"
 
 这个脚本生成本地 `arm64` 应用。[开发手册](当下即礼物/开发手册.md)介绍了桌面点击区域、帧率和构建验收。[创作手册](当下即礼物/创作手册.md)记录了三句话怎样变成三幅画面。
 
+本项目由 [Stayaccept](https://github.com/Stayaccept) 创作。[Codex](https://github.com/codex) 协助制作了在线试玩页、预览动图和中英文介绍。
+
 内嵌字体为 IBM Plex Mono，遵循 [SIL Open Font License 1.1](https://openfontlicense.org/open-font-license-official-text/)。各主题 HTML 内均保留版权声明和许可全文。
 
 ---

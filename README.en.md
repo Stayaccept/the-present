@@ -104,7 +104,11 @@ The Mac app uses Swift, AppKit and WKWebView. On Apple silicon, install Xcode Co
 open "./当下即礼物/当下即礼物.app"
 ```
 
-The script builds for `arm64` locally. See the [development guide](当下即礼物/开发手册.md) and [design notes](当下即礼物/创作手册.md) in Chinese. IBM Plex Mono is embedded under the [SIL Open Font License 1.1](https://openfontlicense.org/open-font-license-official-text/). Each theme includes the copyright notice and full font license.
+The script builds for `arm64` locally. See the [development guide](当下即礼物/开发手册.md) and [design notes](当下即礼物/创作手册.md) in Chinese.
+
+[Stayaccept](https://github.com/Stayaccept) created The Present. [Codex](https://github.com/codex) helped build the interactive demo, capture the animated previews and write the Chinese and English READMEs.
+
+IBM Plex Mono is embedded under the [SIL Open Font License 1.1](https://openfontlicense.org/open-font-license-official-text/). Each theme includes the copyright notice and full font license.
 
 ---
 
