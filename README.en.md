@@ -1,3 +1,11 @@
+<a name="inspiration"></a>
+
+> **Non-commercial use only**
+>
+> You’re welcome to enjoy, study and discuss this project for non-commercial purposes. The embedded fonts remain under their original license.
+>
+> The Christmas tree was inspired by [《和GPT一起把圣诞节装进了（ ）》](https://www.xiaohongshu.com/discovery/item/6b292652000000000f02bad1?source=webshare&xhsshare=pc_web&xsec_token=ABni5z_wxkpg8qeY3OiYUqA37PHGx0fzZB0C-BLFtVKP4=&xsec_source=pc_share), a Xiaohongshu post by **off-key💥(没流量版)**. Thank you for the inspiration! Xiaohongshu may ask you to sign in to view the post.
+
 <h1 align="center">The Present · 当下即礼物</h1>
 
 <p align="center"><strong>I reran the universe. Still you.</strong></p>
@@ -32,8 +40,6 @@ Tap to give one a spin. Tap again to speed it up, or set both sides spinning at 
 In reinforcement learning, γ controls how much future rewards count. Set it to zero and only the immediate reward remains. That's where the title comes from. *The present* is both a moment and a gift.
 
 Each line lights up at the middle, then recursively lights the two halves. Once the snow starts, tap **γ = 0**. A warm light reads back `0`, `present`, and `reward`, right down to the last dot.
-
-The Christmas tree idea was inspired by **off-key💥(没流量版)** and their Xiaohongshu post [《和GPT一起把圣诞节装进了（ ）》](README.md#inspiration). Follow the link in the Chinese credits to read the original post. Xiaohongshu may ask you to sign in.
 
 ## Lunar New Year · Fireworks
 
